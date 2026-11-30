@@ -1,4 +1,4 @@
-# Sharing Is Caring — Data Science Assessment Prep
+# Sharing Is Caring : Data Science Assessment Prep
 
 **Learn. Practice. Share. Grow.**
 
