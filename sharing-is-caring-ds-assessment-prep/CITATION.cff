@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use or adapt this educational repository, please cite it and retain attribution."
+title: "Sharing Is Caring: Data Science Assessment Prep"
+authors:
+  - family-names: "Nid Said"
+    given-names: "Khadija"
+version: 1.0.0
+date-released: 2026-11-30
+url: "https://github.com/dijanidsaid/sharing-is-caring-ds-assessment-prep"
