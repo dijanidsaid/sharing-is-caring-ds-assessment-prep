@@ -25,12 +25,12 @@ The four projects deliberately cover four different machine-learning problem typ
 
 ## The four projects
 
-| # | Project | ML problem | Main concepts |
-|---|---|---|---|
-| 01 | [Customer Churn Prediction](01_churn_binary/) | **Binary classification** | Joining multiple tables, class imbalance, data leakage, Logistic Regression, Random Forest, precision/recall, ROC-AUC, and decision thresholds |
-| 02 | [Credit Risk Rating](02_credit_risk_multiclass/) | **Multiclass classification** | Cleaning mixed-format financial data, encoding, class imbalance, macro F1, confusion matrices, and feature importance |
-| 03 | [House Price Prediction](03_house_prices_regression/) | **Regression** | Target cleaning, skewed distributions, log transformation, outliers, MAE, RMSE, R², and residual diagnostics |
-| 04 | [Customer Segmentation](04_customer_clustering/) | **Clustering** | Feature preparation, scaling, K-Means, elbow method, silhouette score, PCA visualization, and interpreting segments |
+| # | Project | ML problem | What you learn to decide | Main concepts |
+|---|---|---|---|---|
+| 01 | [Customer Churn Prediction](01_churn_binary/) | **Binary classification** | How to predict two possible outcomes | Joining multiple tables, class imbalance, data leakage, Logistic Regression, Random Forest, precision/recall, ROC-AUC, and decision thresholds |
+| 02 | [Credit Risk Rating](02_credit_risk_multiclass/) | **Multiclass classification** | How to handle multiple target classes | Cleaning mixed-format financial data, encoding, class imbalance, macro F1, confusion matrices, and feature importance |
+| 03 | [House Price Prediction](03_house_prices_regression/) | **Regression** | How to predict continuous values | Target cleaning, skewed distributions, log transformation, outliers, MAE, RMSE, R², and residual diagnostics |
+| 04 | [Customer Segmentation](04_customer_clustering/) | **Clustering** | How to discover groups without labels | Feature preparation, scaling, K-Means, elbow method, silhouette score, PCA visualization, and interpreting segments |
 
 Each project folder contains:
 
